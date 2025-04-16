@@ -1,0 +1,3 @@
+I learned that managing requirements collaboratively ensures that the ideas, needs, and concerns of all stakeholders are considered early in the development process. It promotes effective communication within the team, enhances clarity, and reduces the risk of misunderstandings or overlooked requirements later in the project.
+
+Using GitHub as a tool for managing requirements presents some challenges, especially for beginners. The platform can be complex to navigate at first, and it lacks dedicated features specifically designed for comprehensive requirements tracking. Additionally, when multiple contributors are involved, organizing discussions and keeping track of updates can become difficult without a clear structure.
